@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calzado Anericas - Landing Page</title>
+
+    <!-- ESTILOS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f3a45;
+            color: white;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #111;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            margin: 0;
+            font-size: 23px;
+            font-weight: 700;
+        }
+
+        nav span {
+            color: #c40000;
+        }
+
+        /* HERO */
+        .hero {
+            height: 80vh;
+            background: url('images/imagen1.jpg') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position:absolute;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .hero-content {
+            position:absolute;
+            top: 30%;
+            left: 10%;
+            max-width: 550px;
+        }
+
+        .hero-content h1 {
+            font-size: 55px;
+            margin:0;
+        }
+
+        .hero-content p {
+            margin-top: 10px;
+            font-size: 18px;
+            color:#f1f1f1;
+        }
+
+        /* BOTON WHATSAPP */
+        .btn-wsp {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 25px;
+            background: #25d366;
+            color: #111;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        .btn-wsp:hover {
+            background: #1ab455;
+        }
+
+        /* BENEFICIOS */
+        .beneficios {
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .benef-row {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .benef-card {
+            background: #0d0d0d;
+            border: 2px solid #00e676;
+            border-radius: 12px;
+            padding: 20px;
+            width: 300px;
+            display:flex;
+            gap:20px;
+            align-items: center;
+        }
+
+        .benef-card span {
+            font-size: 30px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #333;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .hero-content h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <h2>Calzado <span>Anericas</span></h2>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Calzado de Calidad</h1>
+            <p>Fabricamos calzado industrial, escolar y casual con materiales resistentes, procesos artesanales y un estilo único.</p>
+
+            <a class="btn-wsp" href="https://wa.me/524772300000?text=Hola,%20quiero%20información%20sobre%20los%20zapatos">
+                📲 Cotizar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios">
+        <h2>¿Por qué elegirnos?</h2>
+
+        <div class="benef-row">
+            <div class="benef-card">
+                <span>🏅</span>
+                <p>Materiales de alta resistencia y calidad profesional.</p>
+            </div>
+
+            <div class="benef-card">
+                <span>💼</span>
+                <p>Pedidos por mayoreo para negocios y empresas.</p>
+            </div>
+
+            <div class="benef-card">
+                <span>🎨</span>
+                <p>Diseños personalizados según tus necesidades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 — Calzado Anericas. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
